@@ -91,9 +91,6 @@ export function OfferCard() {
             aria-hidden="true"
           />
         </a>
-        <p className="mt-3 text-center text-xs text-[#9BB5A8]">
-          By continuing you accept the Terms &amp; Privacy
-        </p>
       </div>
     </section>
   );
