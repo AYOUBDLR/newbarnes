@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176" fill="none">
+  <rect x="16" y="16" width="288" height="144" rx="22" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5" stroke-dasharray="6 5" />
+  <circle cx="160" cy="66" r="24" fill="#047857" />
+  <path d="M151 66H169M160 57V75" stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round" />
+  <circle cx="160" cy="66" r="16" stroke="#A7F3D0" stroke-width="1.25" />
+  <text x="160" y="118" text-anchor="middle" fill="#064E3B" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" letter-spacing="0.08em">BRAND LOGO</text>
+  <text x="160" y="138" text-anchor="middle" fill="#047857" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" opacity="0.85">176px Logo Placeholder</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="176" viewBox="0 0 360 176" fill="none">
+  <!-- Decorative 8-point literary stars inspired by the holiday concept -->
+  <path d="M52 38L54.4 45.6L62 48L54.4 50.4L52 58L49.6 50.4L42 48L49.6 45.6L52 38Z" fill="#E2C170" opacity="0.85" />
+  <path d="M308 32L310 38L316 40L310 42L308 48L306 42L300 40L306 38L308 32Z" fill="#E2C170" opacity="0.7" />
+  <path d="M180 20L183 29L192 32L183 35L180 44L177 35L168 32L177 29L180 20Z" fill="#E2C170" />
+
+  <!-- Subtle open book crest -->
+  <g transform="translate(152, 50)">
+    <path d="M28 4C20 4 12 6.5 5 10.5V34C12 30 20 28.5 28 28.5C36 28.5 44 30 51 34V10.5C44 6.5 36 4 28 4Z" fill="#0B2D20" stroke="#E2C170" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M28 4V28.5" stroke="#E2C170" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Primary Literary Serif Wordmark -->
+  <text x="180" y="122" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="0.06em">
+    <tspan fill="#F8F4EA">BARNES </tspan>
+    <tspan fill="#E2C170" font-style="italic">&amp;</tspan>
+    <tspan fill="#F8F4EA"> NOBLE</tspan>
+  </text>
+
+  <!-- Hairline Gold Rules & Edition Tag -->
+  <line x1="78" y1="142" x2="122" y2="142" stroke="#E2C170" stroke-width="1" opacity="0.55" />
+  <text x="180" y="146" text-anchor="middle" fill="#EAD296" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.24em">HOLIDAY REWARD</text>
+  <line x1="238" y1="142" x2="282" y2="142" stroke="#E2C170" stroke-width="1" opacity="0.55" />
+</svg>

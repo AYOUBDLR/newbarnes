@@ -1,0 +1,6 @@
+{
+  "name": "Gift Card Reward Offer",
+  "description": "Single-page gift card reward offer landing page with step-by-step instructions and common questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
